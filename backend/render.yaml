@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: legal-doc-classifier-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
+```
+
+Also update `backend/requirements.txt` — add `gunicorn` at the bottom:
+```
+flask
+flask-cors
+transformers
+torch
+gunicorn

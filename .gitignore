@@ -1,0 +1,17 @@
+# Model folder - too large for GitHub
+backend/legal_classifier_final/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+frontend/node_modules/
+
+# Vite
+frontend/dist/
+
+# Upload script
+backend/upload_model.py
