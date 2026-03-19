@@ -7,7 +7,7 @@ import torch.nn.functional as F
 app = Flask(__name__)
 CORS(app)
 
-MODEL_PATH = "./legal_classifier_final"
+MODEL_PATH = "onkarsarambale11/legal-doc-classifier"
 label_names = ["Property Deed", "Court Order", "Rental Agreement", "Legal Notice"]
 
 print("Loading model...")
